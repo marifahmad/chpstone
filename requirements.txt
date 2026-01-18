@@ -1,0 +1,7 @@
+langchain>=0.0.200
+openai
+chromadb
+neo4j
+tqdm
+pandas
+sentence_transformers 
